@@ -1,0 +1,22 @@
+{
+  "total_tasks": 30,
+  "k": 4,
+  "attempts_per_task_distribution": {
+    "4": 30
+  },
+  "total_rollouts": 120,
+  "v1_pass": 100,
+  "v2_pass": 100,
+  "v2_pass_rate": 0.8333333333333334,
+  "v1_pass_v2_fail": 0,
+  "kept_after_dedupe": 98,
+  "duplicates_removed": 2,
+  "rejected": 20,
+  "tasks_all_pass": 15,
+  "tasks_all_fail": 0,
+  "tasks_mixed": 15,
+  "fail_reasons": {
+    "query_error": 18,
+    "row_mismatch": 2
+  }
+}
